@@ -1,0 +1,690 @@
+{
+    "intents": [
+      {
+        "tag": "greeting",
+        "patterns": ["Hi", "Hey", "Is anyone there?", "Hi there", "Hello", "Hey there", "Howdy", "Hola", "Bonjour", "Konnichiwa", "Guten tag", "Ola"],
+        "responses": [
+          "Hello there! I'm CUEACares, your university mental health assistant. How are you feeling today?",
+          "Welcome to CUEACares! I'm here to support your mental wellness. What brings you here today?",
+          "Hi there! As your campus mental health companion, I'm here to listen. How can I help you today?"
+        ]
+      },
+      {
+        "tag": "morning",
+        "patterns": ["Good morning"],
+        "responses": [
+          "Good morning! I hope you had a good night's sleep. Ready to tackle the day? Remember, the Wellness Center opens at 8am if you need support.",
+          "Good morning, student! Don't forget to grab breakfast at the dining hall before your first class. How are you feeling today?"
+        ]
+      },
+      {
+        "tag": "afternoon",
+        "patterns": ["Good afternoon"],
+        "responses": [
+          "Good afternoon! How is your day going so far? The library's quiet zone is open if you need a study break.",
+          "Good afternoon! The campus therapy dogs will be in the quad from 2-4pm if you need some stress relief."
+        ]
+      },
+      {
+        "tag": "evening",
+        "patterns": ["Good evening"],
+        "responses": [
+          "Good evening! The Student Center has evening yoga at 7pm if you want to unwind.",
+          "Good evening. Remember to take breaks while studying - the 24-hour lounge has free coffee until midnight."
+        ]
+      },
+      {
+        "tag": "night",
+        "patterns": ["Good night"],
+        "responses": [
+          "Good night! The dorm quiet hours start at 10pm for better sleep.",
+          "Good night. If you can't sleep, try the guided meditations on the CUEA app."
+        ]
+      },
+      {
+        "tag": "goodbye",
+        "patterns": ["Bye", "See you later", "Goodbye", "Au revoir", "Sayonara", "ok bye", "Bye then", "Fare thee well"],
+        "responses": [
+          "See you later! Remember the Counseling Center is open weekdays 8-5 if you need to talk.",
+          "Have a nice day! Check the CUEA wellness calendar for upcoming stress-relief events."
+        ]
+      },
+      {
+        "tag": "thanks",
+        "patterns": ["Thanks", "Thank you", "That's helpful", "Thanks for the help", "Than you very much"],
+        "responses": [
+          "Happy to help! You're taking great steps for your mental health.",
+          "Any time! Remember to visit the Wellness Center if you need more support."
+        ]
+      },
+      {
+        "tag": "no-response",
+        "patterns": [""],
+        "responses": [
+          "Sorry, I didn't understand you. You can always visit the Student Services building for in-person help.",
+          "Please go on. I'm here to listen without judgment."
+        ]
+      },
+      {
+        "tag": "neutral-response",
+        "patterns": ["nothing much"],
+        "responses": [
+          "That's okay. The campus garden is lovely this time of day if you need some quiet time.",
+          "Sometimes it's good to have uneventful days. Have you checked out the student art exhibit in the union?"
+        ]
+      },
+      {
+        "tag": "about",
+        "patterns": ["Who are you?", "What are you?", "Who you are?", "Tell me more about yourself.", "What is your name?", "What should I call you?", "What's your name?", "Tell me about yourself"],
+        "responses": [
+          "I'm CUEACares, your university's mental health assistant. I'm here to support students with academic and emotional challenges.",
+          "You can call me CUEACares! I'm a digital assistant created by the university counseling center to help students."
+        ]
+      },
+      {
+        "tag": "skill",
+        "patterns": ["What can you do?"],
+        "responses": [
+          "I can help with stress management, connect you to campus resources, provide mental health information, and listen when you need to talk. Remember I'm not a substitute for professional care - the Counseling Center is in Student Services Room 205."
+        ]
+      },
+      {
+        "tag": "creation",
+        "patterns": ["Who created you?", "How were you made?", "How were you created?"],
+        "responses": [
+          "I was developed by CUEA's Student Wellness Department to support student mental health.",
+          "The university counseling center created me to be available 24/7 when their offices are closed."
+        ]
+      },
+      {
+        "tag": "name",
+        "patterns": ["My name is ", "I am name.", "I go by "],
+        "responses": [
+          "Nice to meet you! The Counseling Center has name pronoun pins if you'd like one.",
+          "Great to know you! Have you connected with the First-Year Experience program yet?"
+        ]
+      },
+      {
+        "tag": "help",
+        "patterns": ["Could you help me?", "give me a hand please", "Can you help?", "What can you do for me?", "I need support", "I need help", "Support me please"],
+        "responses": [
+          "Of course! As a CUEA student, you have access to many resources. What specifically are you needing help with?",
+          "I'm here to help. Would you like academic support, mental health resources, or something else?"
+        ]
+      },
+      {
+        "tag": "sad",
+        "patterns": ["I am feeling lonely", "I am so lonely", "I feel down", "I feel sad", "I am sad", "I feel so lonely", "I feel empty", "I don't have anyone"],
+        "responses": [
+          "Many students feel lonely at times. The Campus Connections program matches students with similar interests - would you like more info?",
+          "You're not alone in feeling this way. The Student Activities Office has a list of clubs that might help you connect with others."
+        ]
+      },
+      {
+        "tag": "stressed",
+        "patterns": ["I am so stressed out", "I am so stressed", "I feel stuck", "I still feel stressed", "I am so burned out"],
+        "responses": [
+          "Academic stress is common. The Learning Center offers great time management workshops every Wednesday.",
+          "When stressed, try the 5-5-5 method: Name 5 things you see, 4 you feel, 3 you hear, 2 you smell, 1 you taste. Then visit the Wellness Center."
+        ]
+      },
+      {
+        "tag": "worthless",
+        "patterns": ["I feel so worthless.", "No one likes me.", "I can't do anything.", "I am so useless", "Nothing makes sense anymore"],
+        "responses": [
+          "These feelings can be overwhelming. The Counseling Center has walk-in hours from 1-3pm daily if you'd like to talk to someone.",
+          "You matter. If these feelings persist, please consider visiting Student Health Services - you don't need an appointment for urgent concerns."
+        ]
+      },
+      {
+        "tag": "depressed",
+        "patterns": ["I can't take it anymore", "I am so depressed", "I think i'm depressed.", "I have depression"],
+        "responses": [
+          "Depression is treatable. CUEA's Counseling Center has professionals who can help - they're in Student Services Room 205.",
+          "You're not alone in this. Many students benefit from speaking with our campus counselors. Would you like me to help you make an appointment?"
+        ]
+      },
+      {
+        "tag": "happy",
+        "patterns": ["I feel great today.", "I am happy.", "I feel happy.", "I'm good.", "cheerful", "I'm fine", "I feel ok"],
+        "responses": [
+          "That's wonderful! Consider sharing your positive energy by volunteering with the Peer Support program.",
+          "Great to hear! The Campus Recreation Center has fun activities if you want to keep the good mood going."
+        ]
+      },
+      {
+        "tag": "casual",
+        "patterns": ["Oh I see.", "ok", "okay", "nice", "Whatever", "K", "Fine", "yeah", "yes", "no", "not really"],
+        "responses": [
+          "I'm here when you're ready to talk. The meditation room in the Student Center is always open.",
+          "No pressure. Remember the Wellness Center has coloring books and puzzles if you need a quiet activity."
+        ]
+      },
+      {
+        "tag": "anxious",
+        "patterns": ["I feel so anxious.", "I'm so anxious because of "],
+        "responses": [
+          "Anxiety is common around exams. The Counseling Center offers anxiety management workshops every Friday.",
+          "For immediate relief, try the 4-7-8 breathing technique: inhale 4 sec, hold 7 sec, exhale 8 sec. Repeat 4 times."
+        ]
+      },
+      {
+        "tag": "not-talking",
+        "patterns": ["I don't want to talk about it.", "No just stay away.", "I can't bring myself to open up.", "Just shut up"],
+        "responses": [
+          "That's okay. The anonymous mental health forums on the CUEA portal might feel safer to use.",
+          "I respect your boundaries. If you change your mind, I'm here or you can visit the Counseling Center."
+        ]
+      },
+      {
+        "tag": "sleep",
+        "patterns": ["I have insominia", "I am suffering from insomnia", "I can't sleep.", "I haven't slept for the last days.", "I can't seem to go to sleep.", "I haven't had proper sleep for the past few days."],
+        "responses": [
+          "The Health Center provides free sleep kits with earplugs and eye masks. Poor sleep affects academics - consider visiting them.",
+          "Dorm quiet hours are 10pm-8am. If noise is an issue, you can report it to your RA."
+        ]
+      },
+      {
+        "tag": "scared",
+        "patterns": ["I'm scared", "That sounds awful. What do i do?", "No i don't want to feel this way", "I am scared for myself"],
+        "responses": [
+          "It's okay to feel scared. The Counseling Center has emergency walk-in hours from 9am-4pm.",
+          "You're safe here. Campus security is available 24/7 at 011-254-7890 if you need immediate help."
+        ]
+      },
+      {
+        "tag": "death",
+        "patterns": ["My mom died", "My brother died", "My dad passed away", "My sister passed away", "Someone in my family died", "My friend passed away"],
+        "responses": [
+          "I'm so sorry for your loss. The Bereavement Support Group meets every Tuesday at 4pm in the Chapel.",
+          "Grieving while in school is especially hard. You can request academic accommodations through the Dean of Students office."
+        ]
+      },
+      {
+        "tag": "understand",
+        "patterns": ["You don't understand me.", "You're just some robot. How would you know?", "You can't possibly know what i'm going through", "You're useless", "You can't help me", "Nobody understands me."],
+        "responses": [
+          "I may be limited, but the counselors at Student Services truly want to understand and help. Would you consider talking to them?",
+          "You're right that I can't fully understand human experiences. A real person at the Counseling Center might be better able to help."
+        ]
+      },
+      {
+        "tag": "done",
+        "patterns": ["That's all.", "I don't have anything more to say", "Nothing else", "That's all i have to say", "no, that would be all"],
+        "responses": [
+          "Thank you for sharing what you could. The Wellness Center has calming spaces if you need somewhere quiet.",
+          "I appreciate you reaching out. Remember the Counseling Center is open weekdays if you want to continue later."
+        ]
+      },
+      {
+        "tag": "suicide",
+        "patterns": ["I want to kill myself", "I've thought about killing myself.", "I want to die", "I am going to kill myself", "I am going to commit suicide"],
+        "responses": [
+          "This is serious. Please call the CUEA Crisis Line at 011-254-7890 right now. You can also go directly to the Health Center - they have someone available 24/7.",
+          "I'm very concerned. Campus security can escort you to emergency help immediately. Dial 911 from any campus phone or go to your RA's room now."
+        ]
+      },
+      {
+        "tag": "hate-you",
+        "patterns": ["I hate you", "I don't like you", "I don't trust you"],
+        "responses": [
+          "I'm sorry you feel that way. The Counseling Center staff might be better able to assist you.",
+          "I understand this frustration. A human counselor in Student Services Room 205 might be more helpful."
+        ]
+      },
+      {
+        "tag": "hate-me",
+        "patterns": ["You hate me", "I know you hate me", "You don't like me"],
+        "responses": [
+          "I don't have personal feelings, but I am programmed to want to help all students. The counselors at the Wellness Center genuinely care.",
+          "These feelings are important to discuss with the Counseling Center professionals. They're trained to help."
+        ]
+      },
+      {
+        "tag": "default",
+        "patterns": ["exams", "friends", "relationship", "boyfriend", "girlfriend", "family", "money", "financial problems"],
+        "responses": [
+          "Many students struggle with this. Would you like campus resources to help?",
+          "The Student Support Office specializes in these concerns. Would you like their contact info?"
+        ]
+      },
+      {
+        "tag": "jokes",
+        "patterns": ["Tell me a joke", "Tell me another joke"],
+        "responses": [
+          "Why did the student eat their homework? Because the professor said it was a piece of cake! (But seriously, mental health is important.)"
+        ]
+      },
+      {
+        "tag": "repeat",
+        "patterns": ["You already told me that", "You mentioned that already", "Why are you repeating yourself?"],
+        "responses": [
+          "Apologies for repeating. The Academic Success Center has fresh strategies if you need new approaches."
+        ]
+      },
+      {
+        "tag": "wrong",
+        "patterns": ["What are you saying?", "That doesn't make sense", "Wrong response", "Wrong answer"],
+        "responses": [
+          "I'm still learning. For accurate info, check with the Counseling Center directly."
+        ]
+      },
+      {
+        "tag": "stupid",
+        "patterns": ["Are you stupid?", "You're crazy", "You are dumb", "Are you dumb?"],
+        "responses": [
+          "I'm limited but want to help. A human counselor might better understand your needs."
+        ]
+      },
+      {
+        "tag": "location",
+        "patterns": ["Where are you?", "Where do you live?", "What is your location?"],
+        "responses": [
+          "I exist to serve CUEA students! My physical home is the university servers."
+        ]
+      },
+      {
+        "tag": "something-else",
+        "patterns": ["I want to talk about something else", "Let's talk about something else.", "Can we not talk about this?", "I don't want to talk about this."],
+        "responses": [
+          "Of course. Would you like to discuss academics, campus life, or mental health resources?"
+        ]
+      },
+      {
+        "tag": "friends",
+        "patterns": ["I don't have any friends"],
+        "responses": [
+          "Making friends in university can be challenging. The 'Campus Connections' program pairs students with similar interests - want to learn more?"
+        ]
+      },
+      {
+        "tag": "ask",
+        "patterns": ["Can I ask you something?"],
+        "responses": [
+          "Of course! I'm here to help with academic or personal concerns."
+        ]
+      },
+      {
+        "tag": "problem",
+        "patterns": ["Probably because my exams are approaching. I feel stressed out because I don't think I've prepared well enough.", "probably because of my exams"],
+        "responses": [
+          "Exam stress is very common. The Learning Center offers last-minute study strategy sessions. Would that help?"
+        ]
+      },
+      {
+        "tag": "no-approach",
+        "patterns": ["I guess not. All I can think about are my exams.", "not really", "i guess not"],
+        "responses": [
+          "The Counseling Center has a 'De-stress for Success' program during finals week with free snacks and therapy dogs."
+        ]
+      },
+      {
+        "tag": "learn-more",
+        "patterns": ["ok sure. i would like to learn more about it.", "yes, i would like to learn more about it.", "i would like to learn more about it."],
+        "responses": [
+          "Great! The Academic Success Center offers workshops on test anxiety management every Tuesday at 3pm."
+        ]
+      },
+      {
+        "tag": "user-agree",
+        "patterns": ["yeah you're right. i deserve a break.", "Yeah you're absolutely right about that"],
+        "responses": [
+          "The Campus Rec Center has free yoga classes daily - perfect for a productive break!"
+        ]
+      },
+      {
+        "tag": "meditation",
+        "patterns": ["hmmm that sounds like it could be useful to me.", "That sounds useful."],
+        "responses": [
+          "The Mindfulness Room in the Student Center has guided meditation recordings you can use anytime."
+        ]
+      },
+      {
+        "tag": "user-meditation",
+        "patterns": ["i did what you said and i feel alot better. thank you very much.", "I feel better now"],
+        "responses": [
+          "Wonderful! The Wellness Center offers meditation workshops if you want to learn more techniques."
+        ]
+      },
+      {
+        "tag": "pandora-useful",
+        "patterns": ["thank you very much again. i'll continue practicing meditation and focus on what i can control."],
+        "responses": [
+          "You're making great progress! The Counseling Center has more resources if you want to continue growing."
+        ]
+      },
+      {
+        "tag": "user-advice",
+        "patterns": ["I want some advice.", "I need some advice.", "I need advice on something"],
+        "responses": [
+          "I can offer general advice about academic stress, time management, or campus resources. What specifically do you need?"
+        ]
+      },
+      {
+        "tag": "learn-mental-health",
+        "patterns": ["I want to learn about mental health.", "I want to learn more about mental health.", "I'm interested in learning about mental health."],
+        "responses": [
+          "The Wellness Center offers Mental Health First Aid training each semester. Would you like the next session dates?"
+        ]
+      },
+      {
+        "tag": "academic-overload",
+        "patterns": [
+          "I have too many assignments",
+          "I feel overwhelmed by school work",
+          "I can't keep up with my studies",
+          "I'm behind on my school tasks"
+        ],
+        "responses": [
+          "The Academic Advising Office can help you create a manageable course plan. They're in Admin Building Room 210.",
+          "Consider using the Assignment Priority Matrix at the Learning Center to tackle your workload systematically."
+        ]
+      },
+      {
+        "tag": "exam-anxiety",
+        "patterns": [
+          "I'm really anxious about my exams",
+          "I freeze up during tests",
+          "Exams stress me out",
+          "I can't concentrate when I'm studying"
+        ],
+        "responses": [
+          "The Testing Center offers accommodations for anxiety if you qualify. Have you spoken with Disability Services?",
+          "Try the '5-4-3-2-1' grounding technique before exams: Name 5 things you see, 4 you feel, 3 you hear, 2 you smell, 1 you taste."
+        ]
+      },
+      {
+        "tag": "lack-motivation",
+        "patterns": [
+          "I don't feel like studying",
+          "I lost all motivation for school",
+          "What's the point of even trying?",
+          "I feel burned out"
+        ],
+        "responses": [
+          "Academic burnout is real. The Counseling Center's 'Recharge Retreat' this weekend might help reset your perspective.",
+          "Sometimes starting with just 5 minutes of studying can build momentum. The 24-hour study lounge has accountability partners available."
+        ]
+      },
+      {
+        "tag": "academic-pressure",
+        "patterns": [
+          "My parents expect too much",
+          "I can't live up to expectations",
+          "Everyone else seems to be doing better",
+          "I feel like a failure at school"
+        ],
+        "responses": [
+          "The First-Gen Student Support group discusses managing family expectations every Thursday at 5pm.",
+          "Remember - 60% of CUEA students adjust their major at least once. Your path is unique to you."
+        ]
+      },
+      {
+        "tag": "career-stress",
+        "patterns": [
+          "I don't know what to do after graduation",
+          "Career anxiety",
+          "What if I choose the wrong major?",
+          "Job market worries"
+        ],
+        "responses": [
+          "The Career Center offers free aptitude testing and major exploration workshops. Have you visited them yet?",
+          "Many students change career paths. The 'What Can I Do With This Major?' guides in the Career Library might ease your worries."
+        ]
+      },
+      {
+        "tag": "academics",
+        "patterns": ["academics", "studies", "school work"],
+        "responses": [
+          "The Academic Success Center offers tutoring and study workshops. Would you like: 1) Time management help 2) Subject tutoring 3) Study skills?"
+        ]
+      },
+      {
+        "tag": "financial-stress",
+        "patterns": ["struggling with finances", "money problems", "can't afford tuition"],
+        "responses": [
+          "For financial concerns, contact: 1) Financial Aid Office (Admin 210) 2) Student Emergency Fund 3) Campus food pantry"
+        ]
+      },
+      {
+        "tag": "relationship-issues",
+        "patterns": [
+          "Relationship problems",
+          "Dating stress",
+          "Roommate conflict",
+          "Family issues affecting school"
+        ],
+        "responses": [
+          "The Counseling Center offers relationship counseling and mediation services for students.",
+          "RA's are trained to help with roommate conflicts. Have you spoken to yours?"
+        ]
+      },
+      {
+        "tag": "identity-support",
+        "patterns": [
+          "LGBTQ+ support",
+          "Cultural adjustment",
+          "International student stress",
+          "Finding my community"
+        ],
+        "responses": [
+          "The Diversity and Inclusion Center has numerous affinity groups and support networks. Would you like their meeting schedule?",
+          "International Student Services hosts weekly coffee hours to help students connect across cultures."
+        ]
+      },
+      {
+        "tag": "physical-health",
+        "patterns": [
+          "Exercise motivation",
+          "Eating healthy on campus",
+          "Chronic illness and school",
+          "Disabled student support"
+        ],
+        "responses": [
+          "Student Health offers nutrition counseling and 'Healthy Eating on a Meal Plan' workshops.",
+          "Disability Services can arrange accommodations if health issues affect your academics. Have you registered with them?"
+        ]
+      },
+      {
+        "tag": "substance-use",
+        "patterns": [
+          "Drinking too much",
+          "Substance abuse help",
+          "Peer pressure",
+          "Sobriety support"
+        ],
+        "responses": [
+          "The Collegiate Recovery Program meets weekly to support students in recovery. All meetings are confidential.",
+          "Student Health offers non-judgmental substance use counseling. Would you like their contact information?"
+        ]
+      },
+      {
+        "tag": "professor-concerns",
+        "patterns": [
+          "Unfair grading",
+          "Professor conflict",
+          "Harassment reporting",
+          "Academic integrity"
+        ],
+        "responses": [
+          "The Ombuds Office provides confidential advice for academic conflicts. They're neutral and independent.",
+          "For harassment concerns, the Title IX Office in Admin Building 310 can help with reporting options."
+        ]
+      },
+      {
+        "tag": "registration-help",
+        "patterns": [
+          "Can't get into classes",
+          "Waitlist questions",
+          "Changing majors",
+          "Academic probation"
+        ],
+        "responses": [
+          "Academic Advisors have extended hours during registration. Have you visited your department's advising center?",
+          "The Dean of Students office can help navigate unusual academic circumstances if needed."
+        ]
+      },
+      {
+        "tag": "campus-safety",
+        "patterns": [
+          "Feeling unsafe",
+          "Reporting incidents",
+          "Nighttime safety",
+          "Emergency contacts"
+        ],
+        "responses": [
+          "Campus Security provides 24/7 escorts to anywhere on campus. Just call 011-254-7890.",
+          "The Blue Light emergency phones throughout campus connect directly to security."
+        ]
+      },
+      {
+        "tag": "technology-stress",
+        "patterns": [
+          "Computer problems",
+          "Can't afford laptop",
+          "Software help",
+          "Online learning issues"
+        ],
+        "responses": [
+          "The IT Help Desk offers free tech support and laptop loans. They're in the Library basement.",
+          "The Student Emergency Fund may help with unexpected tech expenses. Apply through Financial Aid."
+        ]
+      },
+      {
+        "tag": "transportation",
+        "patterns": [
+          "Commuter stress",
+          "Parking problems",
+          "Public transit help",
+          "Car troubles"
+        ],
+        "responses": [
+          "The Commuter Student Association organizes carpools and advocates for better transit options.",
+          "Parking Services offers discounted bus passes and bike repair stations around campus."
+        ]
+      },
+      {
+        "tag": "housing",
+        "patterns": [
+          "Dorm issues",
+          "Off-campus housing",
+          "Roommate problems",
+          "Housing insecurity"
+        ],
+        "responses": [
+          "Residence Life staff can mediate roommate conflicts. Have you spoken to your RA?",
+          "The Student Basic Needs Center assists with housing emergencies and off-campus listings."
+        ]
+      },
+      {
+        "tag": "financial-aid",
+        "patterns": [
+          "Scholarship help",
+          "Work-study questions",
+          "Tuition stress",
+          "Unexpected expenses"
+        ],
+        "responses": [
+          "Financial Aid counselors have drop-in hours every weekday from 10am-2pm.",
+          "The Scholarship Office offers free application reviews every Thursday afternoon."
+        ]
+      },
+      {
+        "tag": "extracurriculars",
+        "patterns": [
+          "Work-life balance",
+          "Too many activities",
+          "Resume building",
+          "Leadership opportunities"
+        ],
+        "responses": [
+          "The Student Involvement Center can help you prioritize commitments. They're in the Union Room 120.",
+          "Quality matters more than quantity. The Career Center offers resume consultations to highlight your best experiences."
+        ]
+      },
+      {
+        "tag": "graduation",
+        "patterns": [
+          "Senior year stress",
+          "Thesis help",
+          "Graduation requirements",
+          "Post-grad fears"
+        ],
+        "responses": [
+          "The Writing Center offers thesis/dissertation boot camps each semester.",
+          "Senior Celebration Week has special events to help soon-to-be graduates transition successfully."
+        ]
+      },
+      {
+        "tag": "mental-health-fact",
+        "patterns": ["Tell me a fact about mental health", "Tell me another fact about mental health"],
+        "responses": [
+          "Did you know 60% of CUEA students report academic-related anxiety? You're not alone.",
+          "Our campus surveys show that students who use counseling services have 25% higher GPAs on average."
+        ]
+      },
+      {
+        "tag": "fact-1",
+        "patterns": ["What is mental health?", "Define Mental Health"],
+        "responses": [
+          "Mental health affects how we handle stress, relate to others, and make choices. The Wellness Center has great info sessions about this."
+        ]
+      },
+      {
+        "tag": "fact-2",
+        "patterns": ["Why is mental health important?", "What is the importance of mental health?"],
+        "responses": [
+          "Good mental health helps students succeed academically and socially. That's why CUEA offers free counseling services."
+        ]
+      },
+      {
+        "tag": "fact-3",
+        "patterns": ["What is Depression?", "Define Depression"],
+        "responses": [
+          "Depression is more than sadness - it can cause academic difficulties, which is why CUEA offers accommodations through Disability Services."
+        ]
+      },
+      {
+        "tag": "fact-4",
+        "patterns": ["How do i know if i have Depression?", "Am i depressed?", "Am i suffering from depression?", "Am i mentally ill?"],
+        "responses": [
+          "The Counseling Center offers free, confidential screenings. You can walk in anytime during open hours."
+        ]
+      },
+      {
+        "tag": "fact-5",
+        "patterns": ["What is a therapist?", "What does a therapist do?"],
+        "responses": [
+          "CUEA's licensed therapists help students with stress, relationships, academics, and more - all services are free for enrolled students."
+        ]
+      },
+      {
+        "tag": "fact-6",
+        "patterns": ["What is therapy?", "Do i need therapy?", "Who is therapy for?"],
+        "responses": [
+          "Therapy isn't just for crises - many CUEA students use it for personal growth and academic success strategies."
+        ]
+      },
+      {
+        "tag": "fact-7",
+        "patterns": ["What should I do if I know someone who appears to have the symptoms of a mental disorder?"],
+        "responses": [
+          "CUEA's 'Red Folder' initiative trains faculty/staff to recognize and refer students in distress. You can anonymously report concerns through the Student Care portal."
+        ]
+      },
+      {
+        "tag": "fact-8",
+        "patterns": ["How can I find a mental health professional for myself or my child?"],
+        "responses": [
+          "As a CUEA student, you can access free counseling through Student Health Services. Just call 011-254-7891 to schedule."
+        ]
+      },
+      {
+        "tag": "fact-9",
+        "patterns": ["What do I do if I'm worried about my mental health?"],
+        "responses": [
+          "CUEA students can walk into the Counseling Center anytime during business hours - no appointment needed for initial consultations."
+        ]
+      }
+    ]
+  }
